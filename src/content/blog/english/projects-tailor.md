@@ -1,7 +1,10 @@
 ---
 title: TAILor
 meta_title: "Knot RockIT PsyAnts - TAILor"
-description: "TAILor writes the TAIL label into your image files in a single step - visible on the picture and machine-readable in the metadata, straight from the right-click menu. You thus meet the EU AI Act’s labelling requirement (Article 50) across five nuanced levels instead of with a blanket label."
+description: "TAILor writes the TAIL label into your image files in a single
+  step - visible on the picture and machine-readable in the metadata, straight
+  from the right-click menu. You thus meet the EU AI Act’s labelling requirement
+  (Article 50) across five nuanced levels instead of with a blanket label."
 date: 2026-10-01T07:00:00.000Z
 image: "/images/webhead_tailor_1200x500.webp"
 categories:
@@ -9,7 +12,10 @@ categories:
 author: ""
 tags: []
 draft: false
-teaser: "TAILor writes the TAIL label into your image files in a single step - visible on the picture and machine-readable in the metadata, straight from the right-click menu. You thus meet the EU AI Act’s labelling requirement (Article 50) across five nuanced levels instead of with a blanket label."
+teaser: "TAILor writes the TAIL label into your image files in a single step -
+  visible on the picture and machine-readable in the metadata, straight from the
+  right-click menu. You thus meet the EU AI Act’s labelling requirement (Article
+  50) across five nuanced levels instead of with a blanket label."
 ---
 ##### The tool behind the label
 
@@ -63,4 +69,4 @@ TAILor implements the TAIL standard technically. The label explains the five lev
 
 ##### Implementation of the labelling requirement
 
-The EU AI Act requires a two-fold safeguard: a label visible to humans and a machine-readable tag within the file. TAILor implements precisely this combination in a single step. The visual TAIL logo ensures human readability, whilst the IPTC and TAIL metadata fulfil the technical requirement. Whilst the European Commission’s voluntary icons provide for a blanket labelling approach, TAILor offers a more nuanced level of compliance. You thereby meet the requirements of Article 50 and achieve a level of transparency that goes beyond the legal minimum. As for the machine-readable marker, for which the deadline expires on 2 December 2026, you are already prepared with TAILor.
+The EU AI Act requires a two-fold safeguard: a label visible to humans and a machine-readable tag within the file. TAILor implements precisely this combination in a single step. The visual TAIL logo ensures human readability, whilst the IPTC and TAIL metadata fulfil the technical requirement. Whilst the European Commission’s voluntary icons provide for a blanket labelling approach, TAILor offers a more nuanced level of compliance. You thereby meet the requirements of Article 50 and achieve a level of transparency that goes beyond the legal minimum. As for the machine-readable marker, for which the deadline expired on 2 December 2026, you are prepared with TAILor.
