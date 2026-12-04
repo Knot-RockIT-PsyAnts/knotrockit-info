@@ -1,7 +1,10 @@
 ---
 title: TAILor
 meta_title: "Knot RockIT PsyAnts - TAILor"
-description: "TAILor schreibt das TAIL-Label in einem Schritt sichtbar auf dein Bild und maschinenlesbar in die Datei - direkt per Rechtsklick im Kontextmenü, ohne zusätzliches Fenster. So erfüllst du die Kennzeichnungspflicht des EU AI Act (Artikel 50) differenziert in fünf Stufen."
+description: "TAILor schreibt das TAIL-Label in einem Schritt sichtbar auf dein
+  Bild und maschinenlesbar in die Datei - direkt per Rechtsklick im Kontextmenü,
+  ohne zusätzliches Fenster. So erfüllst du die Kennzeichnungspflicht des EU AI
+  Act (Artikel 50) differenziert in fünf Stufen."
 date: 2026-10-01T07:00:00.000Z
 image: "/images/webhead_tailor_1200x500.webp"
 categories:
@@ -9,7 +12,10 @@ categories:
 author: ""
 tags: []
 draft: false
-teaser: "TAILor schreibt das TAIL-Label in einem Schritt sichtbar auf dein Bild und maschinenlesbar in die Datei - direkt per Rechtsklick im Kontextmenü, ohne zusätzliches Fenster. So erfüllst du die Kennzeichnungspflicht des EU AI Act (Artikel 50) differenziert in fünf Stufen."
+teaser: "TAILor schreibt das TAIL-Label in einem Schritt sichtbar auf dein Bild
+  und maschinenlesbar in die Datei - direkt per Rechtsklick im Kontextmenü, ohne
+  zusätzliches Fenster. So erfüllst du die Kennzeichnungspflicht des EU AI Act
+  (Artikel 50) differenziert in fünf Stufen."
 ---
 ##### Das Werkzeug hinter dem Label
 
@@ -63,4 +69,4 @@ TAILor setzt den TAIL-Standard technisch um. Das Label erklärt die fünf Stufen
 
 ##### Umsetzung der Kennzeichnungspflicht
 
-Der EU AI Act fordert eine doppelte Absicherung: eine für Menschen sichtbare Kennzeichnung und eine maschinenlesbare Markierung in der Datei. TAILor setzt genau diese Kombination in einem Schritt um. Das visuelle TAIL-Logo erfüllt die menschliche Lesbarkeit, die IPTC- und TAIL-Metadaten erfüllen die technische Pflicht. Während die freiwilligen Icons der EU-Kommission eine pauschale Kennzeichnung vorsehen, liefert TAILor die differenzierte Stufe der Beteiligung mit. Du erfüllst damit die Vorgaben von Artikel 50 und schaffst eine Transparenz, die über das gesetzliche Minimum hinausgeht. Für die maschinenlesbare Markierung, deren Frist am 2. Dezember 2026 ausläuft, bist du mit TAILor bereits vorbereitet.
+Der EU AI Act fordert eine doppelte Absicherung: eine für Menschen sichtbare Kennzeichnung und eine maschinenlesbare Markierung in der Datei. TAILor setzt genau diese Kombination in einem Schritt um. Das visuelle TAIL-Logo erfüllt die menschliche Lesbarkeit, die IPTC- und TAIL-Metadaten erfüllen die technische Pflicht. Während die freiwilligen Icons der EU-Kommission eine pauschale Kennzeichnung vorsehen, liefert TAILor die differenzierte Stufe der Beteiligung mit. Du erfüllst damit die Vorgaben von Artikel 50 und schaffst eine Transparenz, die über das gesetzliche Minimum hinausgeht. Für die maschinenlesbare Markierung, deren Frist am 2. Dezember 2026 ausgelaufen ist, bist du mit TAILor vorbereitet.
