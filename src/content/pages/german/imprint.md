@@ -1,7 +1,8 @@
 ---
 title: "Impressum"
 meta_title: "Knot RockIT PsyAnts - Impressum"
-description: "Verantwortlich für den Inhalt, Datenschutz & Technische Transparenz, KI-generierte Inhalte & Transparenz, Haftungsausschluss"
+description: "Verantwortlich für den Inhalt, Datenschutz & Technische
+  Transparenz, KI-generierte Inhalte & Transparenz, Haftungsausschluss"
 image: ""
 draft: false
 ---
@@ -9,8 +10,8 @@ draft: false
 
 **Verantwortlich für den Inhalt:**\
 Knot RockIT PsyAnts gGmbH\
-Neue Mainzer Straße 84\
-60311 Frankfurt am Main\
+Ferdinand-Happ-Straße 53\
+60314 Frankfurt am Main\
 [contact@knotrockit.org](mailto:contact@knotrockit.org)\
 Handelsregister: HRB 142259\
 Steuernummer: 014/255/74728
