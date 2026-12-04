@@ -1,7 +1,8 @@
 ---
 title: "Imprint"
 meta_title: "Knot RockIT PsyAnts - Imprint"
-description: "Responsible for the content, Privacy & Technical Transparency, AI-Generated Content & Transparency, Disclaimer"
+description: "Responsible for the content, Privacy & Technical Transparency,
+  AI-Generated Content & Transparency, Disclaimer"
 image: ""
 draft: false
 ---
@@ -9,8 +10,8 @@ draft: false
 
 **Responsible for the content:**\
 Knot RockIT PsyAnts gGmbH\
-Neue Mainzer Straße 84\
-60311 Frankfurt am Main\
+Ferdinand-Happ-Straße 53\
+60314 Frankfurt am Main\
 [contact@knotrockit.org](mailto:contact@knotrockit.org)\
 Commercial Register: HRB 142259\
 Tax ID: 014/255/74728
